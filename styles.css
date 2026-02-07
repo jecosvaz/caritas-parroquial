@@ -1,0 +1,124 @@
+/* Cáritas Parroquial (Bootstrap CDN) - overrides rojo/dorado */
+:root{
+  --caritas-red:#990000;
+  --caritas-red-2:#b10a0a;
+  --caritas-gold:#d4af37;
+  --caritas-gold-2:#f0d16c;
+  --caritas-bg:#faf8f2;
+}
+
+body{
+  background:
+    radial-gradient(1100px 400px at 20% 0%, rgba(212,175,55,.15), transparent 60%),
+    radial-gradient(800px 300px at 90% 10%, rgba(153,0,0,.12), transparent 50%),
+    var(--caritas-bg);
+}
+
+/* Accesibilidad */
+.skip-link{
+  position:absolute;
+  left:-999px;
+  top:8px;
+  background:var(--caritas-gold);
+  color:#212121;
+  padding:10px 12px;
+  border-radius:10px;
+  z-index:9999;
+}
+.skip-link:focus{ left:12px; outline:3px solid var(--caritas-red); }
+
+/* Navbar + colores */
+.bg-caritas{ background: var(--caritas-red) !important; }
+.text-caritas{ color: var(--caritas-red) !important; }
+.text-gold{ color: var(--caritas-gold) !important; }
+.border-gold{ border-color: rgba(212,175,55,.55) !important; }
+
+.btn-caritas{
+  background: var(--caritas-red);
+  border-color: var(--caritas-red);
+  color:#fff;
+}
+.btn-caritas:hover{
+  background: var(--caritas-red-2);
+  border-color: var(--caritas-red-2);
+  color:#fff;
+}
+
+.btn-gold{
+  background: var(--caritas-gold);
+  border-color: var(--caritas-gold);
+  color:#212121;
+}
+.btn-gold:hover{
+  background: var(--caritas-gold-2);
+  border-color: var(--caritas-gold-2);
+  color:#212121;
+}
+
+/* Hero */
+.hero{ position:relative; }
+.fw-black{ font-weight: 900; }
+.badge-gold{
+  background: rgba(212,175,55,.18);
+  color:#212121;
+  border:1px solid rgba(212,175,55,.45);
+}
+
+.card-soft{ background: rgba(255,255,255,.92); }
+
+.card-pillar{ border-width: 1px; border-style: solid; }
+
+/* Chips */
+.chip{
+  display:inline-flex;
+  align-items:center;
+  padding:.45rem .65rem;
+  border-radius:999px;
+  background: rgba(255,255,255,.7);
+  border:1px solid rgba(0,0,0,.14);
+  text-decoration:none;
+  font-weight:700;
+  color:#212121;
+}
+.chip:hover{ background: rgba(212,175,55,.12); }
+
+.link-caritas{ color: var(--caritas-red); text-decoration:none; }
+.link-caritas:hover{ text-decoration:underline; }
+
+.quote-caritas{
+  border-left: 4px solid rgba(153,0,0,.55);
+  padding-left: 12px;
+  color:#666;
+}
+
+.section-alt{
+  background: linear-gradient(180deg, rgba(212,175,55,.08), transparent 40%);
+}
+
+.badge-outline{ border-color: rgba(153,0,0,.25) !important; }
+
+.table-gold th{
+  background: rgba(212,175,55,.22) !important;
+}
+
+.alert-soft{
+  background: linear-gradient(135deg, rgba(153,0,0,.08), rgba(212,175,55,.12));
+  border: 1px solid rgba(212,175,55,.35);
+}
+
+.map-placeholder{
+  height: 240px;
+  border-radius: 14px;
+  border: 1px dashed rgba(0,0,0,.25);
+  display:grid;
+  place-items:center;
+  color:#666;
+  background: rgba(255,255,255,.7);
+}
+
+.link-hover:hover{ color: var(--caritas-red) !important; }
+
+/* Preferencias del usuario */
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+}
